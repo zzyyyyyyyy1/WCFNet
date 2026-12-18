@@ -59,7 +59,7 @@ from .wcfnet import WCFNet
 from .wcfnet_utils import WCFIM
 ```
 
-Add `'WCFNet', 'WCFIM',` inside the list. The configs also import the detector via custom_imports. Remove obsolete FRBNet and WFIINet imports and exports if their source files have been removed. Keep unrelated entries.
+Add `'WCFNet', 'WCFIM',` inside the list. The configs also import the detector via custom_imports. 
 
 ## Data preparation
 
